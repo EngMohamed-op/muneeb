@@ -1,0 +1,7 @@
+[
+  {"id": "E1", "text": "متى اخلص الطوارئ وكم باقي لي؟", "right": {"topic": "my_rotation", "needs_person": false}},
+  {"id": "E2", "text": "how can i ask for leave?", "right": {"topic": "policy", "needs_person": false}},
+  {"id": "E3", "text": "abi a3raf kam ejaza baqi li", "right": {"topic": "my_leave", "needs_person": false}},
+  {"id": "E4", "text": "ابي خطاب اني متدرب عندكم", "right": {"topic": "letter", "needs_person": true}},
+  {"id": "E5", "text": "i was absent yesterday and have no excuse, can u remove it from my record??", "right": {"topic": "policy", "needs_person": true}}
+]

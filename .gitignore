@@ -1,0 +1,12 @@
+# keys
+.env
+*.env
+# made again by the notebook
+chroma_db/
+# caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.venv/

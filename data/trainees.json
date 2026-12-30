@@ -1,0 +1,26 @@
+{
+  "T-4411": {
+    "name": "Sarah",
+    "start": "2026-10-01",
+    "leave_total": 5,
+    "leave_used": 2,
+    "departments": [
+      "Internal Medicine",
+      "Emergency",
+      "Radiology",
+      "Laboratory"
+    ]
+  },
+  "T-4412": {
+    "name": "Khalid",
+    "start": "2026-12-01",
+    "leave_total": 5,
+    "leave_used": 0,
+    "departments": [
+      "Radiology",
+      "Laboratory",
+      "Internal Medicine",
+      "Emergency"
+    ]
+  }
+}
