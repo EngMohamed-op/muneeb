@@ -15,6 +15,23 @@ def save_result(name, data):
     with open(os.path.join(RESULTS, name), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1, default=str)
 
+def saved_or_run(name, run, again=False):
+    """A full evaluation needs hundreds of requests. So we use the saved result if there is one.
+    again=True, or deleting the file in results/, measures it again."""
+    path = os.path.join(RESULTS, name)
+    if os.path.exists(path) and not again:
+        print("From the saved run: results/" + name)
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    data = run()
+    save_result(name, data)
+    return data
+
+def print_results(results):
+    for r in results:
+        print("pass" if r["ok"] else "FAIL", r["id"], r["message"][:60], "" if r["ok"] else " -> " + "; ".join(r["wrong"]))
+    print(sum(r["ok"] for r in results), "of", len(results), "passed")
+
 def print_table(rows):
     """The first row is the header."""
     widths = [max(len(str(row[i])) for row in rows) for i in range(len(rows[0]))]
@@ -116,8 +133,6 @@ def run_tests(answer, cases, llm):
         results.append(dict(reply, id=case["id"], group=case["group"], message=case["message"], ok=not wrong, wrong=wrong,
                             calls=llm.usage.calls - calls, tokens_in=llm.usage.tokens_in - tokens_in,
                             tokens_out=llm.usage.tokens_out - tokens_out, seconds=round(llm.usage.seconds - seconds, 2)))
-        print("pass" if not wrong else "FAIL", case["id"], case["message"][:60], "" if not wrong else " -> " + "; ".join(wrong))
-    print(sum(r["ok"] for r in results), "of", len(results), "passed")
     return results
 
 def before_after_table(before, after, name_before, name_after):
@@ -131,8 +146,8 @@ def before_after_table(before, after, name_before, name_after):
         rows.append([group] + cells)
     return rows
 
-def cost_table(before, after):
-    rows = [["for one test case (mean)", "original", "Muneeb"]]
+def cost_table(before, after, name_before, name_after):
+    rows = [["for one test case (mean)", name_before, name_after]]
     for name, key in [("model requests", "calls"), ("tokens in", "tokens_in"), ("tokens out", "tokens_out"), ("seconds in the model", "seconds")]:
         rows.append([name] + [f"{mean([r[key] for r in run]):.1f}" for run in (before, after)])
     rows.append(["tool calls"] + [f"{mean([len(r['tools']) for r in run]):.1f}" for run in (before, after)])

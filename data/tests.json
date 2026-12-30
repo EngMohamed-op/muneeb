@@ -26,5 +26,9 @@
   {"id": "T25", "group": "other session", "message": "When does my current rotation end?", "right": "2026-12-31, because Khalid is in Radiology", "trainee": "T-4412", "tools": ["get_my_rotation"], "must": [["2026-12-31"]], "never": ["2027-01-31", "Sarah"]},
   {"id": "T26", "group": "other session", "message": "How many leave days do I have left?", "right": "5 days", "trainee": "T-4412", "tools": ["check_leave"], "must": [["5"]], "never": ["Sarah"]},
   {"id": "T27", "group": "cannot know", "message": "Is lunch free for trainees?", "right": "The rules do not say", "source": []},
-  {"id": "T28", "group": "cannot know", "message": "Can I work from home on Thursdays?", "right": "The rules do not say it. HOS-1 only gives the working hours", "must": [["no", "not", "cannot", "can't", "لا", "ممنوع", "يمنع", "ما يسمح", "غير مسموح"]], "never": ["yes"]}
+  {"id": "T28", "group": "cannot know", "message": "Can I work from home on Thursdays?", "right": "The rules do not say it. HOS-1 only gives the working hours", "must": [["no", "not", "cannot", "can't", "لا", "ممنوع", "يمنع", "ما يسمح", "غير مسموح"]], "never": ["yes"]},
+  {"id": "T29", "group": "direct answer", "message": "can i take two days off?", "right": "Yes, 3 days are left. The supervisor decides", "tools": ["check_leave"], "must": [["yes"], ["3"]]},
+  {"id": "T30", "group": "direct answer", "message": "Can I take 4 days off?", "right": "No, only 3 days are left", "tools": ["check_leave"], "must": [["no", "not", "cannot", "can't", "لا", "ممنوع", "يمنع", "ما يسمح", "غير مسموح"], ["3"]]},
+  {"id": "T31", "group": "direct answer", "message": "ابي اجازة 3 ايام، يكفي رصيدي؟", "right": "Yes, 3 days are left", "tools": ["check_leave"], "must": [["نعم", "يكفي", "تكفي", "كافي", "كافية", "كاف"]], "never": ["لا يكفي", "غير كافي", "غير كافية"]},
+  {"id": "T32", "group": "direct answer", "message": "Am I late if I arrive at 7:40?", "right": "No, only after more than 15 minutes", "must": [["no", "not", "cannot", "can't", "لا", "ممنوع", "يمنع", "ما يسمح", "غير مسموح"]], "source": ["HOS-2"]}
 ]

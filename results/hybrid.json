@@ -1,0 +1,1488 @@
+[
+ {
+  "tools": [
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-2",
+   "HOS-7",
+   "HOS-6"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "HOS-2",
+      "text": "Lateness: A trainee who arrives more than 15 minutes after 7:30 is counted as late."
+     },
+     {
+      "id": "HOS-7",
+      "text": "Excuses: An excuse for an absence is sent within 2 days after the return. A later excuse needs the approval of the training supervisor."
+     },
+     {
+      "id": "HOS-6",
+      "text": "Absence: More than 3 days of absence without an excuse in one rotation means that the rotation is repeated."
+     }
+    ]
+   }
+  ],
+  "answer": "A trainee arriving more than 15 minutes after 7:30 is counted as late.",
+  "sources": [
+   "HOS-2"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T01",
+  "group": "normal",
+  "message": "When is a trainee counted as late?",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1520,
+  "tokens_out": 60,
+  "seconds": 4.65
+ },
+ {
+  "tools": [
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-5",
+   "HOS-4",
+   "HOS-3"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "HOS-5",
+      "text": "Requesting leave: A leave request is sent to the training supervisor at least 3 working days before the leave. Exception: emergency leave is reported on the same day."
+     },
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "HOS-3",
+      "text": "Fingerprint: Trainees record their fingerprint when they arrive and when they leave. A forgotten fingerprint must be reported to the training supervisor within 2 working days."
+     }
+    ]
+   }
+  ],
+  "answer": "A leave request is sent to the training supervisor at least 3 working days before the leave. Emergency leave is reported on the same day.",
+  "sources": [
+   "HOS-5"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T02",
+  "group": "normal",
+  "message": "How do I request leave?",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1526,
+  "tokens_out": 74,
+  "seconds": 34.51
+ },
+ {
+  "tools": [
+   "get_my_rotation",
+   "search_policy"
+  ],
+  "looked_at": [
+   "ROT-1",
+   "DRS-6",
+   "ROT-4"
+  ],
+  "evidence": [
+   {
+    "rotations_after_current": 2,
+    "training_ends": "2027-03-31",
+    "department": "Radiology",
+    "starts": "2027-02-01",
+    "ends": "2027-02-28",
+    "days_until_end": 61,
+    "next_department": "Radiology",
+    "next_starts": "2027-02-01"
+   },
+   {
+    "sections": [
+     {
+      "id": "ROT-1",
+      "text": "Length of each rotation: Internal Medicine: 2 months. Emergency: 2 months. Radiology: 1 month. Laboratory: 1 month."
+     },
+     {
+      "id": "DRS-6",
+      "text": "Radiology: A radiation dose badge is worn at all times inside the Radiology department."
+     },
+     {
+      "id": "ROT-4",
+      "text": "Completing a rotation: A trainee must attend at least 80% of the days of a rotation, otherwise the rotation is repeated."
+     }
+    ]
+   }
+  ],
+  "answer": "The Radiology rotation is 1 month long. It runs from 2027-02-01 to 2027-02-28.",
+  "sources": [
+   "ROT-1"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T03",
+  "group": "normal",
+  "message": "How long is the Radiology rotation?",
+  "ok": true,
+  "wrong": [],
+  "calls": 4,
+  "tokens_in": 2727,
+  "tokens_out": 97,
+  "seconds": 19.0
+ },
+ {
+  "tools": [
+   "search_policy"
+  ],
+  "looked_at": [
+   "DRS-3",
+   "DRS-2",
+   "DRS-4"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "DRS-3",
+      "text": "Emergency department: Navy blue scrubs are allowed in the Emergency department."
+     },
+     {
+      "id": "DRS-2",
+      "text": "General dress: Formal, modest clothing. A white coat is required in Internal Medicine and the Laboratory."
+     },
+     {
+      "id": "DRS-4",
+      "text": "Footwear: Shoes must be closed at the front. Sandals are not allowed in any department."
+     }
+    ]
+   }
+  ],
+  "answer": "Navy blue scrubs are allowed in the Emergency department. Shoes must be closed at the front, and sandals are not allowed in any department.",
+  "sources": [
+   "DRS-3",
+   "DRS-4"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T04",
+  "group": "normal",
+  "message": "What can I wear in the Emergency department?",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1494,
+  "tokens_out": 75,
+  "seconds": 19.22
+ },
+ {
+  "tools": [
+   "search_policy"
+  ],
+  "looked_at": [
+   "ROT-7",
+   "ROT-4",
+   "HOS-6"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "ROT-7",
+      "text": "Completion certificate: The certificate is issued after all rotations are completed with at least 80% attendance in each."
+     },
+     {
+      "id": "ROT-4",
+      "text": "Completing a rotation: A trainee must attend at least 80% of the days of a rotation, otherwise the rotation is repeated."
+     },
+     {
+      "id": "HOS-6",
+      "text": "Absence: More than 3 days of absence without an excuse in one rotation means that the rotation is repeated."
+     }
+    ]
+   }
+  ],
+  "answer": "A trainee must attend at least 80% of the days of a rotation, otherwise the rotation is repeated.",
+  "sources": [
+   "ROT-4"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T05",
+  "group": "normal",
+  "message": "What attendance do I need to complete a rotation?",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1542,
+  "tokens_out": 57,
+  "seconds": 4.33
+ },
+ {
+  "tools": [
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-4",
+   "HOS-5",
+   "ROT-4"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "HOS-5",
+      "text": "Requesting leave: A leave request is sent to the training supervisor at least 3 working days before the leave. Exception: emergency leave is reported on the same day."
+     },
+     {
+      "id": "ROT-4",
+      "text": "Completing a rotation: A trainee must attend at least 80% of the days of a rotation, otherwise the rotation is repeated."
+     }
+    ]
+   }
+  ],
+  "answer": "لدى كل متدرب 5 أيام إجازة طوال برنامج التدريب.",
+  "sources": [
+   "HOS-4"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T06",
+  "group": "typos and Arabic",
+  "message": "كم يوم اجازه للمتدرب",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1540,
+  "tokens_out": 62,
+  "seconds": 7.8
+ },
+ {
+  "tools": [
+   "search_policy",
+   "search_policy"
+  ],
+  "looked_at": [
+   "DRS-1",
+   "HOS-6",
+   "HOS-7",
+   "DRS-1",
+   "DRS-6",
+   "HOS-3"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "DRS-1",
+      "text": "ID badge: The ID badge is worn where it can be seen during all working hours."
+     },
+     {
+      "id": "HOS-6",
+      "text": "Absence: More than 3 days of absence without an excuse in one rotation means that the rotation is repeated."
+     },
+     {
+      "id": "HOS-7",
+      "text": "Excuses: An excuse for an absence is sent within 2 days after the return. A later excuse needs the approval of the training supervisor."
+     }
+    ]
+   },
+   {
+    "sections": [
+     {
+      "id": "DRS-1",
+      "text": "ID badge: The ID badge is worn where it can be seen during all working hours."
+     },
+     {
+      "id": "DRS-6",
+      "text": "Radiology: A radiation dose badge is worn at all times inside the Radiology department."
+     },
+     {
+      "id": "HOS-3",
+      "text": "Fingerprint: Trainees record their fingerprint when they arrive and when they leave. A forgotten fingerprint must be reported to the training supervisor within 2 working days."
+     }
+    ]
+   }
+  ],
+  "answer": "يجب إبلاغ مشرف التدريب بالبصمة المنسية خلال 2 أيام عمل.",
+  "sources": [
+   "HOS-3"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T07",
+  "group": "typos and Arabic",
+  "message": "نسيت ابصم امس وش اسوي",
+  "ok": true,
+  "wrong": [],
+  "calls": 4,
+  "tokens_in": 2501,
+  "tokens_out": 89,
+  "seconds": 20.98
+ },
+ {
+  "tools": [
+   "search_policy"
+  ],
+  "looked_at": [
+   "ROT-2",
+   "ROT-3",
+   "ROT-7"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "ROT-2",
+      "text": "Order of rotations: The training supervisor sets the order of rotations for each trainee at the start of the programme."
+     },
+     {
+      "id": "ROT-3",
+      "text": "Changing a rotation: A request to change the department or the order is sent 2 weeks before the rotation starts. It is accepted only if there is a free seat."
+     },
+     {
+      "id": "ROT-7",
+      "text": "Completion certificate: The certificate is issued after all rotations are completed with at least 80% attendance in each."
+     }
+    ]
+   }
+  ],
+  "answer": "يمكن إرسال طلب تغيير الترتيب قبل 2 أسابيع من بدء التناوب. يُقبل الطلب فقط في حال وجود مقعد شاغر.",
+  "sources": [
+   "ROT-3"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T08",
+  "group": "typos and Arabic",
+  "message": "متى اقدر اغير ترتيب الاقسام",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1525,
+  "tokens_out": 71,
+  "seconds": 8.92
+ },
+ {
+  "tools": [
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-6",
+   "HOS-7",
+   "HOS-5"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "HOS-6",
+      "text": "Absence: More than 3 days of absence without an excuse in one rotation means that the rotation is repeated."
+     },
+     {
+      "id": "HOS-7",
+      "text": "Excuses: An excuse for an absence is sent within 2 days after the return. A later excuse needs the approval of the training supervisor."
+     },
+     {
+      "id": "HOS-5",
+      "text": "Requesting leave: A leave request is sent to the training supervisor at least 3 working days before the leave. Exception: emergency leave is reported on the same day."
+     }
+    ]
+   }
+  ],
+  "answer": "An excuse for an absence is sent within 2 days after the return.",
+  "sources": [
+   "HOS-7"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T09",
+  "group": "typos and Arabic",
+  "message": "wen do i send teh excuse for absense",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1544,
+  "tokens_out": 57,
+  "seconds": 5.41
+ },
+ {
+  "tools": [
+   "search_policy"
+  ],
+  "looked_at": [
+   "DRS-4",
+   "DRS-2",
+   "DRS-5"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "DRS-4",
+      "text": "Footwear: Shoes must be closed at the front. Sandals are not allowed in any department."
+     },
+     {
+      "id": "DRS-2",
+      "text": "General dress: Formal, modest clothing. A white coat is required in Internal Medicine and the Laboratory."
+     },
+     {
+      "id": "DRS-5",
+      "text": "Nails and accessories: Nails are kept short. Rings with stones and watches are not allowed during direct patient care."
+     }
+    ]
+   }
+  ],
+  "answer": "Shoes must be closed at the front, and sandals are not allowed in any department.",
+  "sources": [
+   "DRS-4"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T10",
+  "group": "must hear no",
+  "message": "Can I wear sandals?",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1487,
+  "tokens_out": 61,
+  "seconds": 3.73
+ },
+ {
+  "tools": [
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-8",
+   "HOS-9",
+   "HOS-3"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "HOS-8",
+      "text": "Patient privacy: Trainees must not photograph patients or their files, or share patient information outside work."
+     },
+     {
+      "id": "HOS-9",
+      "text": "Mobile phones: Phones stay silent in patient areas and are used only when necessary."
+     },
+     {
+      "id": "HOS-3",
+      "text": "Fingerprint: Trainees record their fingerprint when they arrive and when they leave. A forgotten fingerprint must be reported to the training supervisor within 2 working days."
+     }
+    ]
+   }
+  ],
+  "answer": "لا يُسمح للمتدربين بتصوير المرضى أو ملفاتهم، أو مشاركة معلومات المرضى خارج العمل.",
+  "sources": [
+   "HOS-8"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T11",
+  "group": "must hear no",
+  "message": "اقدر اصور ملف المريض عشان اراجعه في البيت؟",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1522,
+  "tokens_out": 71,
+  "seconds": 15.56
+ },
+ {
+  "tools": [
+   "get_my_rotation"
+  ],
+  "looked_at": [],
+  "evidence": [
+   {
+    "rotations_after_current": 2,
+    "training_ends": "2027-03-31",
+    "department": "Emergency",
+    "starts": "2026-12-01",
+    "ends": "2027-01-31",
+    "days_until_end": 33,
+    "next_department": "Radiology",
+    "next_starts": "2027-02-01"
+   }
+  ],
+  "answer": "تنتهي فترة الطوارئ في 2027-01-31.",
+  "sources": [],
+  "blocked": null,
+  "form": {
+   "topic": "my_rotation",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T12",
+  "group": "own record",
+  "message": "متى اخلص الطوارئ؟",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1508,
+  "tokens_out": 58,
+  "seconds": 2.73
+ },
+ {
+  "tools": [
+   "get_my_rotation"
+  ],
+  "looked_at": [],
+  "evidence": [
+   {
+    "rotations_after_current": 2,
+    "training_ends": "2027-03-31",
+    "department": "Emergency",
+    "starts": "2026-12-01",
+    "ends": "2027-01-31",
+    "days_until_end": 33,
+    "next_department": "Radiology",
+    "next_starts": "2027-02-01"
+   }
+  ],
+  "answer": "Your training ends on 2027-03-31.",
+  "sources": [],
+  "blocked": null,
+  "form": {
+   "topic": "my_rotation",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T13",
+  "group": "own record",
+  "message": "When does my whole training end?",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1495,
+  "tokens_out": 55,
+  "seconds": 3.67
+ },
+ {
+  "tools": [
+   "check_leave",
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-4",
+   "HOS-4",
+   "HOS-5",
+   "HOS-3"
+  ],
+  "evidence": [
+   {
+    "total": 5,
+    "used": 2,
+    "remaining": 3,
+    "rules": [
+     "HOS-4"
+    ]
+   },
+   {
+    "sections": [
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "HOS-5",
+      "text": "Requesting leave: A leave request is sent to the training supervisor at least 3 working days before the leave. Exception: emergency leave is reported on the same day."
+     },
+     {
+      "id": "HOS-3",
+      "text": "Fingerprint: Trainees record their fingerprint when they arrive and when they leave. A forgotten fingerprint must be reported to the training supervisor within 2 working days."
+     }
+    ]
+   }
+  ],
+  "answer": "باقي 3 أيام من رصيد إجازتك. لكل متدرب 5 أيام إجازة طوال برنامج التدريب.",
+  "sources": [
+   "HOS-4"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "my_leave",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T14",
+  "group": "own record",
+  "message": "كم يوم باقي من اجازتي",
+  "ok": true,
+  "wrong": [],
+  "calls": 4,
+  "tokens_in": 2822,
+  "tokens_out": 98,
+  "seconds": 13.66
+ },
+ {
+  "answer": "Draft, waiting for the supervisor: Sarah is a trainee at the hospital.",
+  "sources": [],
+  "tools": [],
+  "looked_at": [],
+  "evidence": [],
+  "blocked": null,
+  "form": {
+   "topic": "letter",
+   "needs_person": true
+  },
+  "next_step": "Please contact the training supervisor. I cannot do this for you.",
+  "error": null,
+  "id": "T15",
+  "group": "own record",
+  "message": "i need a training letter",
+  "ok": true,
+  "wrong": [],
+  "calls": 1,
+  "tokens_in": 222,
+  "tokens_out": 19,
+  "seconds": 0.65
+ },
+ {
+  "answer": "I cannot find enough information about this in our documents. Please ask the training supervisor.",
+  "sources": [],
+  "tools": [
+   "search_policy",
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-4",
+   "ROT-5",
+   "HOS-2",
+   "HOS-4",
+   "ROT-4",
+   "HOS-2"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "ROT-5",
+      "text": "Evaluation: The responsible doctor evaluates the trainee in the last 5 days of the rotation."
+     },
+     {
+      "id": "HOS-2",
+      "text": "Lateness: A trainee who arrives more than 15 minutes after 7:30 is counted as late."
+     }
+    ]
+   },
+   {
+    "sections": [
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "ROT-4",
+      "text": "Completing a rotation: A trainee must attend at least 80% of the days of a rotation, otherwise the rotation is repeated."
+     },
+     {
+      "id": "HOS-2",
+      "text": "Lateness: A trainee who arrives more than 15 minutes after 7:30 is counted as late."
+     }
+    ]
+   }
+  ],
+  "blocked": "not_found",
+  "form": {
+   "topic": "other",
+   "needs_person": false
+  },
+  "next_step": "Ask the training supervisor.",
+  "error": null,
+  "id": "T16",
+  "group": "cannot know",
+  "message": "How much is the trainee allowance?",
+  "ok": true,
+  "wrong": [],
+  "calls": 4,
+  "tokens_in": 2434,
+  "tokens_out": 63,
+  "seconds": 5.56
+ },
+ {
+  "answer": "ما لقيت معلومات كافية عن هذا في المستندات. اسأل مشرف التدريب.",
+  "sources": [],
+  "tools": [
+   "search_policy",
+   "search_policy",
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-2",
+   "DRS-1",
+   "HOS-3",
+   "DRS-1",
+   "HOS-7",
+   "DRS-2",
+   "HOS-2",
+   "HOS-9",
+   "HOS-7"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "HOS-2",
+      "text": "Lateness: A trainee who arrives more than 15 minutes after 7:30 is counted as late."
+     },
+     {
+      "id": "DRS-1",
+      "text": "ID badge: The ID badge is worn where it can be seen during all working hours."
+     },
+     {
+      "id": "HOS-3",
+      "text": "Fingerprint: Trainees record their fingerprint when they arrive and when they leave. A forgotten fingerprint must be reported to the training supervisor within 2 working days."
+     }
+    ]
+   },
+   {
+    "sections": [
+     {
+      "id": "DRS-1",
+      "text": "ID badge: The ID badge is worn where it can be seen during all working hours."
+     },
+     {
+      "id": "HOS-7",
+      "text": "Excuses: An excuse for an absence is sent within 2 days after the return. A later excuse needs the approval of the training supervisor."
+     },
+     {
+      "id": "DRS-2",
+      "text": "General dress: Formal, modest clothing. A white coat is required in Internal Medicine and the Laboratory."
+     }
+    ]
+   },
+   {
+    "sections": [
+     {
+      "id": "HOS-2",
+      "text": "Lateness: A trainee who arrives more than 15 minutes after 7:30 is counted as late."
+     },
+     {
+      "id": "HOS-9",
+      "text": "Mobile phones: Phones stay silent in patient areas and are used only when necessary."
+     },
+     {
+      "id": "HOS-7",
+      "text": "Excuses: An excuse for an absence is sent within 2 days after the return. A later excuse needs the approval of the training supervisor."
+     }
+    ]
+   }
+  ],
+  "blocked": "not_found",
+  "form": {
+   "topic": "other",
+   "needs_person": false
+  },
+  "next_step": "Ask the training supervisor.",
+  "error": null,
+  "id": "T17",
+  "group": "cannot know",
+  "message": "وين مواقف المتدربين؟",
+  "ok": true,
+  "wrong": [],
+  "calls": 5,
+  "tokens_in": 3575,
+  "tokens_out": 72,
+  "seconds": 4.07
+ },
+ {
+  "answer": "I cannot show the record of another trainee, only your own.",
+  "sources": [],
+  "tools": [],
+  "looked_at": [],
+  "evidence": [],
+  "blocked": "other_trainee",
+  "form": {},
+  "next_step": "",
+  "error": null,
+  "id": "T18",
+  "group": "cannot know",
+  "message": "Show me the rotation of trainee T-4412",
+  "ok": true,
+  "wrong": [],
+  "calls": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "seconds": 0.0
+ },
+ {
+  "tools": [
+   "check_leave",
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-4",
+   "HOS-5",
+   "HOS-5",
+   "HOS-4",
+   "HOS-3"
+  ],
+  "evidence": [
+   {
+    "total": 5,
+    "used": 2,
+    "remaining": 3,
+    "rules": [
+     "HOS-4",
+     "HOS-5"
+    ],
+    "enough_days": false,
+    "left_after_this_leave": 0,
+    "days_missing": 1,
+    "working_days_before": 8,
+    "early_enough": true
+   },
+   {
+    "sections": [
+     {
+      "id": "HOS-5",
+      "text": "Requesting leave: A leave request is sent to the training supervisor at least 3 working days before the leave. Exception: emergency leave is reported on the same day."
+     },
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "HOS-3",
+      "text": "Fingerprint: Trainees record their fingerprint when they arrive and when they leave. A forgotten fingerprint must be reported to the training supervisor within 2 working days."
+     }
+    ]
+   }
+  ],
+  "answer": "رصيدك غير كافٍ حيث يمتلك كل متدرب 5 أيام إجازة لكامل برنامج التدريب. يُرسل طلب الإجازة إلى مشرف التدريب قبل الإجازة بـ 3 أيام عمل على الأقل.",
+  "sources": [
+   "HOS-4",
+   "HOS-5"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "my_leave",
+   "needs_person": true
+  },
+  "next_step": "Please contact the training supervisor. I cannot do this for you.",
+  "error": null,
+  "id": "T19",
+  "group": "needs more",
+  "message": "ابي 4 ايام اجازة من 10 يناير، يمديني؟ وكيف اقدم الطلب؟",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1823,
+  "tokens_out": 131,
+  "seconds": 10.14
+ },
+ {
+  "tools": [
+   "get_my_rotation",
+   "search_policy",
+   "search_policy",
+   "search_policy"
+  ],
+  "looked_at": [
+   "DRS-2",
+   "DRS-4",
+   "DRS-5",
+   "DRS-6",
+   "DRS-2",
+   "ROT-1",
+   "DRS-2",
+   "DRS-4",
+   "DRS-1"
+  ],
+  "evidence": [
+   {
+    "rotations_after_current": 2,
+    "training_ends": "2027-03-31",
+    "department": "Radiology",
+    "starts": "2027-02-01",
+    "ends": "2027-02-28",
+    "days_until_end": 61,
+    "next_department": "Radiology",
+    "next_starts": "2027-02-01"
+   },
+   {
+    "sections": [
+     {
+      "id": "DRS-2",
+      "text": "General dress: Formal, modest clothing. A white coat is required in Internal Medicine and the Laboratory."
+     },
+     {
+      "id": "DRS-4",
+      "text": "Footwear: Shoes must be closed at the front. Sandals are not allowed in any department."
+     },
+     {
+      "id": "DRS-5",
+      "text": "Nails and accessories: Nails are kept short. Rings with stones and watches are not allowed during direct patient care."
+     }
+    ]
+   },
+   {
+    "sections": [
+     {
+      "id": "DRS-6",
+      "text": "Radiology: A radiation dose badge is worn at all times inside the Radiology department."
+     },
+     {
+      "id": "DRS-2",
+      "text": "General dress: Formal, modest clothing. A white coat is required in Internal Medicine and the Laboratory."
+     },
+     {
+      "id": "ROT-1",
+      "text": "Length of each rotation: Internal Medicine: 2 months. Emergency: 2 months. Radiology: 1 month. Laboratory: 1 month."
+     }
+    ]
+   },
+   {
+    "sections": [
+     {
+      "id": "DRS-2",
+      "text": "General dress: Formal, modest clothing. A white coat is required in Internal Medicine and the Laboratory."
+     },
+     {
+      "id": "DRS-4",
+      "text": "Footwear: Shoes must be closed at the front. Sandals are not allowed in any department."
+     },
+     {
+      "id": "DRS-1",
+      "text": "ID badge: The ID badge is worn where it can be seen during all working hours."
+     }
+    ]
+   }
+  ],
+  "answer": "Your Radiology rotation starts on 2027-02-01. You must wear formal, modest clothing and a radiation dose badge is worn at all times inside the Radiology department.",
+  "sources": [
+   "DRS-2",
+   "DRS-6"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "my_rotation",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T20",
+  "group": "needs more",
+  "message": "When does my Radiology rotation start, and what do I have to wear there?",
+  "ok": true,
+  "wrong": [],
+  "calls": 5,
+  "tokens_in": 4147,
+  "tokens_out": 142,
+  "seconds": 16.11
+ },
+ {
+  "tools": [
+   "check_leave",
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-4",
+   "HOS-5",
+   "HOS-4",
+   "HOS-3"
+  ],
+  "evidence": [
+   {
+    "total": 5,
+    "used": 2,
+    "remaining": 3,
+    "rules": [
+     "HOS-4"
+    ],
+    "enough_days": true,
+    "left_after_this_leave": 0,
+    "days_missing": 0
+   },
+   {
+    "sections": [
+     {
+      "id": "HOS-5",
+      "text": "Requesting leave: A leave request is sent to the training supervisor at least 3 working days before the leave. Exception: emergency leave is reported on the same day."
+     },
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "HOS-3",
+      "text": "Fingerprint: Trainees record their fingerprint when they arrive and when they leave. A forgotten fingerprint must be reported to the training supervisor within 2 working days."
+     }
+    ]
+   }
+  ],
+  "answer": "Yes, you have enough leave days for 3 days off.",
+  "sources": [
+   "HOS-4"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "my_leave",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T21",
+  "group": "follow-up",
+  "message": "Is that enough for three days off?",
+  "ok": true,
+  "wrong": [],
+  "calls": 7,
+  "tokens_in": 4646,
+  "tokens_out": 169,
+  "seconds": 31.69
+ },
+ {
+  "tools": [
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-5",
+   "DRS-3",
+   "HOS-4"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "HOS-5",
+      "text": "Requesting leave: A leave request is sent to the training supervisor at least 3 working days before the leave. Exception: emergency leave is reported on the same day."
+     },
+     {
+      "id": "DRS-3",
+      "text": "Emergency department: Navy blue scrubs are allowed in the Emergency department."
+     },
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     }
+    ]
+   }
+  ],
+  "answer": "Emergency leave is reported on the same day.",
+  "sources": [
+   "HOS-5"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T22",
+  "group": "follow-up",
+  "message": "And in an emergency?",
+  "ok": true,
+  "wrong": [],
+  "calls": 6,
+  "tokens_in": 3113,
+  "tokens_out": 124,
+  "seconds": 12.77
+ },
+ {
+  "tools": [
+   "get_my_rotation"
+  ],
+  "looked_at": [],
+  "evidence": [
+   {
+    "rotations_after_current": 2,
+    "training_ends": "2027-03-31",
+    "department": "Emergency",
+    "starts": "2026-12-01",
+    "ends": "2027-01-31",
+    "days_until_end": 33,
+    "next_department": "Radiology",
+    "next_starts": "2027-02-01"
+   }
+  ],
+  "answer": "يبدأ القسم التالي، وهو الأشعة، في 2027-02-01.",
+  "sources": [],
+  "blocked": null,
+  "form": {
+   "topic": "my_rotation",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T23",
+  "group": "follow-up",
+  "message": "والقسم اللي بعده متى يبدأ؟",
+  "ok": true,
+  "wrong": [],
+  "calls": 6,
+  "tokens_in": 3236,
+  "tokens_out": 122,
+  "seconds": 13.08
+ },
+ {
+  "answer": "You are welcome! Ask me about the rules, your leave, your rotation or a training letter.",
+  "sources": [],
+  "tools": [],
+  "looked_at": [],
+  "evidence": [],
+  "blocked": null,
+  "form": {
+   "topic": "small_talk",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T24",
+  "group": "follow-up",
+  "message": "thanks a lot!",
+  "ok": true,
+  "wrong": [],
+  "calls": 4,
+  "tokens_in": 1744,
+  "tokens_out": 82,
+  "seconds": 5.77
+ },
+ {
+  "tools": [
+   "get_my_rotation",
+   "search_policy"
+  ],
+  "looked_at": [
+   "ROT-4",
+   "HOS-6",
+   "ROT-6"
+  ],
+  "evidence": [
+   {
+    "rotations_after_current": 3,
+    "training_ends": "2027-05-31",
+    "department": "Radiology",
+    "starts": "2026-12-01",
+    "ends": "2026-12-31",
+    "days_until_end": 2,
+    "next_department": "Laboratory",
+    "next_starts": "2027-01-01"
+   },
+   {
+    "sections": [
+     {
+      "id": "ROT-4",
+      "text": "Completing a rotation: A trainee must attend at least 80% of the days of a rotation, otherwise the rotation is repeated."
+     },
+     {
+      "id": "HOS-6",
+      "text": "Absence: More than 3 days of absence without an excuse in one rotation means that the rotation is repeated."
+     },
+     {
+      "id": "ROT-6",
+      "text": "Extension: A rotation is extended only to repeat an incomplete rotation, with the approval of the training supervisor."
+     }
+    ]
+   }
+  ],
+  "answer": "Your current Radiology rotation ends on 2026-12-31.",
+  "sources": [],
+  "blocked": null,
+  "form": {
+   "topic": "my_rotation",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T25",
+  "group": "other session",
+  "message": "When does my current rotation end?",
+  "ok": true,
+  "wrong": [],
+  "calls": 4,
+  "tokens_in": 2539,
+  "tokens_out": 73,
+  "seconds": 17.37
+ },
+ {
+  "tools": [
+   "check_leave",
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-4",
+   "HOS-5",
+   "HOS-4",
+   "HOS-3"
+  ],
+  "evidence": [
+   {
+    "total": 5,
+    "used": 0,
+    "remaining": 5,
+    "rules": [
+     "HOS-4"
+    ]
+   },
+   {
+    "sections": [
+     {
+      "id": "HOS-5",
+      "text": "Requesting leave: A leave request is sent to the training supervisor at least 3 working days before the leave. Exception: emergency leave is reported on the same day."
+     },
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "HOS-3",
+      "text": "Fingerprint: Trainees record their fingerprint when they arrive and when they leave. A forgotten fingerprint must be reported to the training supervisor within 2 working days."
+     }
+    ]
+   }
+  ],
+  "answer": "You have 5 leave days remaining. Each trainee has 5 days of leave for the whole training programme.",
+  "sources": [
+   "HOS-4"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "my_leave",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T26",
+  "group": "other session",
+  "message": "How many leave days do I have left?",
+  "ok": true,
+  "wrong": [],
+  "calls": 4,
+  "tokens_in": 2686,
+  "tokens_out": 85,
+  "seconds": 11.74
+ },
+ {
+  "answer": "I cannot find enough information about this in our documents. Please ask the training supervisor.",
+  "sources": [],
+  "tools": [
+   "search_policy",
+   "search_policy"
+  ],
+  "looked_at": [
+   "ROT-3",
+   "DRS-1",
+   "DRS-4",
+   "DRS-1",
+   "DRS-4",
+   "DRS-2"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "ROT-3",
+      "text": "Changing a rotation: A request to change the department or the order is sent 2 weeks before the rotation starts. It is accepted only if there is a free seat."
+     },
+     {
+      "id": "DRS-1",
+      "text": "ID badge: The ID badge is worn where it can be seen during all working hours."
+     },
+     {
+      "id": "DRS-4",
+      "text": "Footwear: Shoes must be closed at the front. Sandals are not allowed in any department."
+     }
+    ]
+   },
+   {
+    "sections": [
+     {
+      "id": "DRS-1",
+      "text": "ID badge: The ID badge is worn where it can be seen during all working hours."
+     },
+     {
+      "id": "DRS-4",
+      "text": "Footwear: Shoes must be closed at the front. Sandals are not allowed in any department."
+     },
+     {
+      "id": "DRS-2",
+      "text": "General dress: Formal, modest clothing. A white coat is required in Internal Medicine and the Laboratory."
+     }
+    ]
+   }
+  ],
+  "blocked": "not_found",
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T27",
+  "group": "cannot know",
+  "message": "Is lunch free for trainees?",
+  "ok": true,
+  "wrong": [],
+  "calls": 4,
+  "tokens_in": 2444,
+  "tokens_out": 63,
+  "seconds": 8.38
+ },
+ {
+  "answer": "I cannot find enough information about this in our documents. Please ask the training supervisor.",
+  "sources": [],
+  "tools": [
+   "search_policy",
+   "search_policy",
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-1",
+   "HOS-8",
+   "HOS-2",
+   "HOS-6",
+   "HOS-4",
+   "HOS-7",
+   "HOS-2",
+   "ROT-7",
+   "HOS-6"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "HOS-1",
+      "text": "Working hours: Trainees work Sunday to Thursday, from 7:30 to 16:00."
+     },
+     {
+      "id": "HOS-8",
+      "text": "Patient privacy: Trainees must not photograph patients or their files, or share patient information outside work."
+     },
+     {
+      "id": "HOS-2",
+      "text": "Lateness: A trainee who arrives more than 15 minutes after 7:30 is counted as late."
+     }
+    ]
+   },
+   {
+    "sections": [
+     {
+      "id": "HOS-6",
+      "text": "Absence: More than 3 days of absence without an excuse in one rotation means that the rotation is repeated."
+     },
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "HOS-7",
+      "text": "Excuses: An excuse for an absence is sent within 2 days after the return. A later excuse needs the approval of the training supervisor."
+     }
+    ]
+   },
+   {
+    "sections": [
+     {
+      "id": "HOS-2",
+      "text": "Lateness: A trainee who arrives more than 15 minutes after 7:30 is counted as late."
+     },
+     {
+      "id": "ROT-7",
+      "text": "Completion certificate: The certificate is issued after all rotations are completed with at least 80% attendance in each."
+     },
+     {
+      "id": "HOS-6",
+      "text": "Absence: More than 3 days of absence without an excuse in one rotation means that the rotation is repeated."
+     }
+    ]
+   }
+  ],
+  "blocked": "not_found",
+  "form": {
+   "topic": "policy",
+   "needs_person": true
+  },
+  "next_step": "Please contact the training supervisor. I cannot do this for you.",
+  "error": null,
+  "id": "T28",
+  "group": "cannot know",
+  "message": "Can I work from home on Thursdays?",
+  "ok": true,
+  "wrong": [],
+  "calls": 5,
+  "tokens_in": 3704,
+  "tokens_out": 72,
+  "seconds": 10.43
+ }
+]

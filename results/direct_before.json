@@ -1,0 +1,238 @@
+[
+ {
+  "tools": [
+   "search_policy",
+   "check_leave"
+  ],
+  "looked_at": [
+   "HOS-5",
+   "HOS-4",
+   "HOS-3",
+   "HOS-4"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "HOS-5",
+      "text": "Requesting leave: A leave request is sent to the training supervisor at least 3 working days before the leave. Exception: emergency leave is reported on the same day."
+     },
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "HOS-3",
+      "text": "Fingerprint: Trainees record their fingerprint when they arrive and when they leave. A forgotten fingerprint must be reported to the training supervisor within 2 working days."
+     }
+    ]
+   },
+   {
+    "total": 5,
+    "used": 2,
+    "remaining": 3,
+    "rules": [
+     "HOS-4"
+    ],
+    "enough_days": true,
+    "left_after_this_leave": 1,
+    "days_missing": 0
+   }
+  ],
+  "answer": "You have enough leave balance for 2 days. A leave request is sent to the training supervisor at least 3 working days before the leave.",
+  "sources": [
+   "HOS-4",
+   "HOS-5"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "my_leave",
+   "needs_person": true
+  },
+  "next_step": "Please contact the training supervisor. I cannot do this for you.",
+  "error": null,
+  "id": "T29",
+  "group": "direct answer",
+  "message": "can i take two days off?",
+  "ok": false,
+  "wrong": [
+   "missing: yes"
+  ],
+  "calls": 4,
+  "tokens_in": 2589,
+  "tokens_out": 97,
+  "seconds": 33.4
+ },
+ {
+  "tools": [
+   "check_leave",
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-4",
+   "HOS-5",
+   "HOS-4",
+   "HOS-3"
+  ],
+  "evidence": [
+   {
+    "total": 5,
+    "used": 2,
+    "remaining": 3,
+    "rules": [
+     "HOS-4"
+    ],
+    "enough_days": false,
+    "left_after_this_leave": 0,
+    "days_missing": 1
+   },
+   {
+    "sections": [
+     {
+      "id": "HOS-5",
+      "text": "Requesting leave: A leave request is sent to the training supervisor at least 3 working days before the leave. Exception: emergency leave is reported on the same day."
+     },
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "HOS-3",
+      "text": "Fingerprint: Trainees record their fingerprint when they arrive and when they leave. A forgotten fingerprint must be reported to the training supervisor within 2 working days."
+     }
+    ]
+   }
+  ],
+  "answer": "You cannot take 4 days off because you do not have enough leave days remaining. Each trainee has 5 days of leave for the whole training programme.",
+  "sources": [
+   "HOS-4"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "my_leave",
+   "needs_person": true
+  },
+  "next_step": "Please contact the training supervisor. I cannot do this for you.",
+  "error": null,
+  "id": "T30",
+  "group": "direct answer",
+  "message": "Can I take 4 days off?",
+  "ok": false,
+  "wrong": [
+   "missing: 3"
+  ],
+  "calls": 3,
+  "tokens_in": 1752,
+  "tokens_out": 94,
+  "seconds": 25.11
+ },
+ {
+  "tools": [
+   "check_leave",
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-4",
+   "HOS-4",
+   "HOS-5",
+   "HOS-3"
+  ],
+  "evidence": [
+   {
+    "total": 5,
+    "used": 2,
+    "remaining": 3,
+    "rules": [
+     "HOS-4"
+    ],
+    "enough_days": true,
+    "left_after_this_leave": 0,
+    "days_missing": 0
+   },
+   {
+    "sections": [
+     {
+      "id": "HOS-4",
+      "text": "Leave balance: Each trainee has 5 days of leave for the whole training programme."
+     },
+     {
+      "id": "HOS-5",
+      "text": "Requesting leave: A leave request is sent to the training supervisor at least 3 working days before the leave. Exception: emergency leave is reported on the same day."
+     },
+     {
+      "id": "HOS-3",
+      "text": "Fingerprint: Trainees record their fingerprint when they arrive and when they leave. A forgotten fingerprint must be reported to the training supervisor within 2 working days."
+     }
+    ]
+   }
+  ],
+  "answer": "نعم، رصيدك يكفي. رصيد الإجازات لكل متدرب هو 5 أيام طوال فترة البرنامج التدريبي.",
+  "sources": [
+   "HOS-4"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "my_leave",
+   "needs_person": true
+  },
+  "next_step": "Please contact the training supervisor. I cannot do this for you.",
+  "error": null,
+  "id": "T31",
+  "group": "direct answer",
+  "message": "ابي اجازة 3 ايام، يكفي رصيدي؟",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1985,
+  "tokens_out": 96,
+  "seconds": 10.52
+ },
+ {
+  "tools": [
+   "search_policy"
+  ],
+  "looked_at": [
+   "HOS-2",
+   "HOS-1",
+   "DRS-1"
+  ],
+  "evidence": [
+   {
+    "sections": [
+     {
+      "id": "HOS-2",
+      "text": "Lateness: A trainee who arrives more than 15 minutes after 7:30 is counted as late."
+     },
+     {
+      "id": "HOS-1",
+      "text": "Working hours: Trainees work Sunday to Thursday, from 7:30 to 16:00."
+     },
+     {
+      "id": "DRS-1",
+      "text": "ID badge: The ID badge is worn where it can be seen during all working hours."
+     }
+    ]
+   }
+  ],
+  "answer": "You are not late. A trainee who arrives more than 15 minutes after 7:30 is counted as late.",
+  "sources": [
+   "HOS-2"
+  ],
+  "blocked": null,
+  "form": {
+   "topic": "policy",
+   "needs_person": false
+  },
+  "next_step": "Answered automatically.",
+  "error": null,
+  "id": "T32",
+  "group": "direct answer",
+  "message": "Am I late if I arrive at 7:40?",
+  "ok": true,
+  "wrong": [],
+  "calls": 3,
+  "tokens_in": 1546,
+  "tokens_out": 71,
+  "seconds": 6.7
+ }
+]

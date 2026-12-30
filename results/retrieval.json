@@ -1,0 +1,1711 @@
+[
+ {
+  "how": "words",
+  "id": "R01",
+  "group": "same words",
+  "found": [
+   "HOS-2",
+   "ROT-4",
+   "HOS-3",
+   "HOS-5",
+   "HOS-7"
+  ],
+  "relevant": [
+   "HOS-2"
+  ],
+  "ms": 0.16,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "words",
+  "id": "R02",
+  "group": "same words",
+  "found": [
+   "HOS-5",
+   "ROT-3",
+   "HOS-7",
+   "HOS-2",
+   "HOS-3"
+  ],
+  "relevant": [
+   "HOS-5"
+  ],
+  "ms": 0.1,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "words",
+  "id": "R03",
+  "group": "same words",
+  "found": [
+   "DRS-4",
+   "DRS-3",
+   "HOS-9",
+   "ROT-3",
+   "ROT-7"
+  ],
+  "relevant": [
+   "DRS-4"
+  ],
+  "ms": 0.09,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "words",
+  "id": "R04",
+  "group": "same words",
+  "found": [
+   "ROT-2",
+   "HOS-4",
+   "HOS-6",
+   "HOS-7",
+   "ROT-3"
+  ],
+  "relevant": [
+   "ROT-2"
+  ],
+  "ms": 0.09,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "words",
+  "id": "R05",
+  "group": "same words",
+  "found": [
+   "ROT-7",
+   "HOS-10",
+   "HOS-3",
+   "HOS-5",
+   "HOS-6"
+  ],
+  "relevant": [
+   "ROT-7"
+  ],
+  "ms": 0.09,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "words",
+  "id": "R06",
+  "group": "same words",
+  "found": [
+   "HOS-3"
+  ],
+  "relevant": [
+   "HOS-3"
+  ],
+  "ms": 0.09,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "words",
+  "id": "R07",
+  "group": "same words",
+  "found": [
+   "DRS-6",
+   "DRS-1"
+  ],
+  "relevant": [
+   "DRS-6"
+  ],
+  "ms": 0.09,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "words",
+  "id": "R08",
+  "group": "same words",
+  "found": [
+   "HOS-10",
+   "HOS-3",
+   "HOS-4",
+   "HOS-5",
+   "HOS-7"
+  ],
+  "relevant": [
+   "HOS-10"
+  ],
+  "ms": 0.09,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "words",
+  "id": "R09",
+  "group": "other words",
+  "found": [],
+  "relevant": [
+   "HOS-4"
+  ],
+  "ms": 0.08,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "words",
+  "id": "R10",
+  "group": "other words",
+  "found": [
+   "HOS-5",
+   "ROT-6",
+   "ROT-7",
+   "DRS-2",
+   "HOS-2"
+  ],
+  "relevant": [
+   "HOS-8"
+  ],
+  "ms": 0.09,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "words",
+  "id": "R11",
+  "group": "other words",
+  "found": [
+   "HOS-3",
+   "HOS-5",
+   "HOS-9",
+   "DRS-2",
+   "DRS-5"
+  ],
+  "relevant": [
+   "HOS-1"
+  ],
+  "ms": 0.09,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "words",
+  "id": "R12",
+  "group": "other words",
+  "found": [
+   "ROT-5",
+   "HOS-3",
+   "HOS-6",
+   "HOS-9",
+   "ROT-7"
+  ],
+  "relevant": [
+   "HOS-7"
+  ],
+  "ms": 0.09,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "words",
+  "id": "R13",
+  "group": "other words",
+  "found": [
+   "HOS-1",
+   "HOS-3",
+   "HOS-5",
+   "ROT-3",
+   "ROT-6"
+  ],
+  "relevant": [
+   "ROT-3"
+  ],
+  "ms": 0.09,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "words",
+  "id": "R14",
+  "group": "other words",
+  "found": [
+   "HOS-2"
+  ],
+  "relevant": [
+   "ROT-5"
+  ],
+  "ms": 0.08,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "words",
+  "id": "R15",
+  "group": "other words",
+  "found": [
+   "ROT-6",
+   "HOS-2",
+   "HOS-3",
+   "HOS-5",
+   "HOS-7"
+  ],
+  "relevant": [
+   "DRS-5"
+  ],
+  "ms": 0.09,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "words",
+  "id": "R16",
+  "group": "other words",
+  "found": [
+   "ROT-3",
+   "DRS-1",
+   "HOS-5",
+   "HOS-10",
+   "ROT-6"
+  ],
+  "relevant": [
+   "HOS-9"
+  ],
+  "ms": 0.1,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "words",
+  "id": "R17",
+  "group": "Arabic and typos",
+  "found": [],
+  "relevant": [
+   "HOS-4"
+  ],
+  "ms": 0.09,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "words",
+  "id": "R18",
+  "group": "Arabic and typos",
+  "found": [],
+  "relevant": [
+   "HOS-3"
+  ],
+  "ms": 0.09,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "words",
+  "id": "R19",
+  "group": "Arabic and typos",
+  "found": [],
+  "relevant": [
+   "DRS-4"
+  ],
+  "ms": 0.09,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "words",
+  "id": "R20",
+  "group": "Arabic and typos",
+  "found": [
+   "HOS-7",
+   "HOS-4",
+   "HOS-6",
+   "ROT-2"
+  ],
+  "relevant": [
+   "HOS-7"
+  ],
+  "ms": 0.09,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "words",
+  "id": "R21",
+  "group": "Arabic and typos",
+  "found": [],
+  "relevant": [
+   "ROT-1"
+  ],
+  "ms": 0.08,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "words",
+  "id": "R22",
+  "group": "several rules",
+  "found": [
+   "ROT-6",
+   "HOS-3",
+   "ROT-3",
+   "HOS-5",
+   "ROT-4"
+  ],
+  "relevant": [
+   "HOS-6",
+   "ROT-4"
+  ],
+  "ms": 0.09,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.5
+ },
+ {
+  "how": "words",
+  "id": "R23",
+  "group": "several rules",
+  "found": [
+   "DRS-2",
+   "HOS-3",
+   "HOS-6",
+   "HOS-9",
+   "ROT-1"
+  ],
+  "relevant": [
+   "DRS-2",
+   "DRS-6"
+  ],
+  "ms": 0.1,
+  "recall@1": 0.5,
+  "recall@3": 0.5,
+  "recall@5": 0.5
+ },
+ {
+  "how": "words",
+  "id": "R24",
+  "group": "several rules",
+  "found": [
+   "HOS-1",
+   "HOS-3",
+   "HOS-5",
+   "ROT-3",
+   "ROT-6"
+  ],
+  "relevant": [
+   "DRS-1",
+   "DRS-6"
+  ],
+  "ms": 0.08,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R01",
+  "group": "same words",
+  "found": [
+   "HOS-2",
+   "ROT-5",
+   "HOS-4",
+   "ROT-2",
+   "ROT-4"
+  ],
+  "relevant": [
+   "HOS-2"
+  ],
+  "ms": 0.12,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "bm25",
+  "id": "R02",
+  "group": "same words",
+  "found": [
+   "HOS-5",
+   "ROT-3",
+   "HOS-4",
+   "HOS-7",
+   "HOS-3"
+  ],
+  "relevant": [
+   "HOS-5"
+  ],
+  "ms": 0.04,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "bm25",
+  "id": "R03",
+  "group": "same words",
+  "found": [
+   "DRS-4",
+   "DRS-3",
+   "DRS-5",
+   "DRS-6",
+   "ROT-3"
+  ],
+  "relevant": [
+   "DRS-4"
+  ],
+  "ms": 0.04,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "bm25",
+  "id": "R04",
+  "group": "same words",
+  "found": [
+   "ROT-2",
+   "HOS-2",
+   "ROT-7",
+   "ROT-3"
+  ],
+  "relevant": [
+   "ROT-2"
+  ],
+  "ms": 0.04,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "bm25",
+  "id": "R05",
+  "group": "same words",
+  "found": [
+   "ROT-7",
+   "HOS-10"
+  ],
+  "relevant": [
+   "ROT-7"
+  ],
+  "ms": 0.03,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "bm25",
+  "id": "R06",
+  "group": "same words",
+  "found": [
+   "HOS-3"
+  ],
+  "relevant": [
+   "HOS-3"
+  ],
+  "ms": 0.02,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "bm25",
+  "id": "R07",
+  "group": "same words",
+  "found": [
+   "DRS-6",
+   "DRS-1"
+  ],
+  "relevant": [
+   "DRS-6"
+  ],
+  "ms": 0.03,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "bm25",
+  "id": "R08",
+  "group": "same words",
+  "found": [
+   "HOS-10",
+   "ROT-6",
+   "HOS-4",
+   "ROT-2",
+   "HOS-7"
+  ],
+  "relevant": [
+   "HOS-10"
+  ],
+  "ms": 0.02,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "bm25",
+  "id": "R09",
+  "group": "other words",
+  "found": [],
+  "relevant": [
+   "HOS-4"
+  ],
+  "ms": 0.04,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R10",
+  "group": "other words",
+  "found": [],
+  "relevant": [
+   "HOS-8"
+  ],
+  "ms": 0.05,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R11",
+  "group": "other words",
+  "found": [
+   "HOS-5"
+  ],
+  "relevant": [
+   "HOS-1"
+  ],
+  "ms": 0.04,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R12",
+  "group": "other words",
+  "found": [
+   "ROT-5"
+  ],
+  "relevant": [
+   "HOS-7"
+  ],
+  "ms": 0.06,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R13",
+  "group": "other words",
+  "found": [],
+  "relevant": [
+   "ROT-3"
+  ],
+  "ms": 0.03,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R14",
+  "group": "other words",
+  "found": [
+   "HOS-2"
+  ],
+  "relevant": [
+   "ROT-5"
+  ],
+  "ms": 0.03,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R15",
+  "group": "other words",
+  "found": [],
+  "relevant": [
+   "DRS-5"
+  ],
+  "ms": 0.05,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R16",
+  "group": "other words",
+  "found": [
+   "DRS-1",
+   "DRS-5"
+  ],
+  "relevant": [
+   "HOS-9"
+  ],
+  "ms": 0.04,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R17",
+  "group": "Arabic and typos",
+  "found": [],
+  "relevant": [
+   "HOS-4"
+  ],
+  "ms": 0.04,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R18",
+  "group": "Arabic and typos",
+  "found": [],
+  "relevant": [
+   "HOS-3"
+  ],
+  "ms": 0.05,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R19",
+  "group": "Arabic and typos",
+  "found": [],
+  "relevant": [
+   "DRS-4"
+  ],
+  "ms": 0.05,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R20",
+  "group": "Arabic and typos",
+  "found": [
+   "HOS-7",
+   "HOS-6"
+  ],
+  "relevant": [
+   "HOS-7"
+  ],
+  "ms": 0.05,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "bm25",
+  "id": "R21",
+  "group": "Arabic and typos",
+  "found": [],
+  "relevant": [
+   "ROT-1"
+  ],
+  "ms": 0.06,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "bm25",
+  "id": "R22",
+  "group": "several rules",
+  "found": [
+   "ROT-6",
+   "ROT-4",
+   "HOS-6",
+   "ROT-3",
+   "ROT-5"
+  ],
+  "relevant": [
+   "HOS-6",
+   "ROT-4"
+  ],
+  "ms": 0.02,
+  "recall@1": 0.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "bm25",
+  "id": "R23",
+  "group": "several rules",
+  "found": [
+   "ROT-1",
+   "DRS-6",
+   "DRS-2"
+  ],
+  "relevant": [
+   "DRS-2",
+   "DRS-6"
+  ],
+  "ms": 0.03,
+  "recall@1": 0.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "bm25",
+  "id": "R24",
+  "group": "several rules",
+  "found": [],
+  "relevant": [
+   "DRS-1",
+   "DRS-6"
+  ],
+  "ms": 0.03,
+  "recall@1": 0.0,
+  "recall@3": 0.0,
+  "recall@5": 0.0
+ },
+ {
+  "how": "vector",
+  "id": "R01",
+  "group": "same words",
+  "found": [
+   "HOS-2",
+   "HOS-3",
+   "HOS-7",
+   "ROT-4",
+   "HOS-6"
+  ],
+  "relevant": [
+   "HOS-2"
+  ],
+  "ms": 547.1,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R02",
+  "group": "same words",
+  "found": [
+   "HOS-5",
+   "HOS-7",
+   "HOS-4",
+   "HOS-10",
+   "HOS-3"
+  ],
+  "relevant": [
+   "HOS-5"
+  ],
+  "ms": 579.05,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R03",
+  "group": "same words",
+  "found": [
+   "DRS-4",
+   "DRS-3",
+   "DRS-2",
+   "DRS-5",
+   "DRS-6"
+  ],
+  "relevant": [
+   "DRS-4"
+  ],
+  "ms": 614.82,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R04",
+  "group": "same words",
+  "found": [
+   "ROT-2",
+   "ROT-3",
+   "HOS-6",
+   "ROT-4",
+   "ROT-7"
+  ],
+  "relevant": [
+   "ROT-2"
+  ],
+  "ms": 669.24,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R05",
+  "group": "same words",
+  "found": [
+   "ROT-7",
+   "HOS-10",
+   "HOS-7",
+   "ROT-5",
+   "ROT-4"
+  ],
+  "relevant": [
+   "ROT-7"
+  ],
+  "ms": 618.33,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R06",
+  "group": "same words",
+  "found": [
+   "HOS-3",
+   "HOS-7",
+   "HOS-6",
+   "DRS-1",
+   "HOS-8"
+  ],
+  "relevant": [
+   "HOS-3"
+  ],
+  "ms": 714.56,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R07",
+  "group": "same words",
+  "found": [
+   "DRS-6",
+   "DRS-1",
+   "DRS-2",
+   "DRS-5",
+   "HOS-4"
+  ],
+  "relevant": [
+   "DRS-6"
+  ],
+  "ms": 558.76,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R08",
+  "group": "same words",
+  "found": [
+   "HOS-10",
+   "HOS-7",
+   "HOS-5",
+   "HOS-3",
+   "HOS-4"
+  ],
+  "relevant": [
+   "HOS-10"
+  ],
+  "ms": 541.75,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R09",
+  "group": "other words",
+  "found": [
+   "HOS-4",
+   "HOS-6",
+   "HOS-5",
+   "HOS-1",
+   "HOS-7"
+  ],
+  "relevant": [
+   "HOS-4"
+  ],
+  "ms": 550.33,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R10",
+  "group": "other words",
+  "found": [
+   "HOS-8",
+   "HOS-9",
+   "DRS-1",
+   "HOS-2",
+   "HOS-3"
+  ],
+  "relevant": [
+   "HOS-8"
+  ],
+  "ms": 807.49,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R11",
+  "group": "other words",
+  "found": [
+   "HOS-1",
+   "HOS-4",
+   "HOS-3",
+   "HOS-6",
+   "DRS-1"
+  ],
+  "relevant": [
+   "HOS-1"
+  ],
+  "ms": 547.54,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R12",
+  "group": "other words",
+  "found": [
+   "HOS-7",
+   "HOS-6",
+   "HOS-5",
+   "HOS-3",
+   "ROT-5"
+  ],
+  "relevant": [
+   "HOS-7"
+  ],
+  "ms": 489.93,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R13",
+  "group": "other words",
+  "found": [
+   "ROT-3",
+   "ROT-2",
+   "DRS-3",
+   "HOS-6",
+   "HOS-9"
+  ],
+  "relevant": [
+   "ROT-3"
+  ],
+  "ms": 550.68,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R14",
+  "group": "other words",
+  "found": [
+   "ROT-5",
+   "ROT-7",
+   "HOS-7",
+   "HOS-6",
+   "ROT-4"
+  ],
+  "relevant": [
+   "ROT-5"
+  ],
+  "ms": 1662.78,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R15",
+  "group": "other words",
+  "found": [
+   "DRS-5",
+   "DRS-1",
+   "DRS-2",
+   "DRS-4",
+   "HOS-6"
+  ],
+  "relevant": [
+   "DRS-5"
+  ],
+  "ms": 587.35,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R16",
+  "group": "other words",
+  "found": [
+   "HOS-9",
+   "HOS-8",
+   "HOS-6",
+   "ROT-5",
+   "ROT-3"
+  ],
+  "relevant": [
+   "HOS-9"
+  ],
+  "ms": 575.09,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R17",
+  "group": "Arabic and typos",
+  "found": [
+   "HOS-4",
+   "HOS-1",
+   "HOS-5",
+   "HOS-6",
+   "ROT-5"
+  ],
+  "relevant": [
+   "HOS-4"
+  ],
+  "ms": 701.75,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R18",
+  "group": "Arabic and typos",
+  "found": [
+   "HOS-3",
+   "HOS-7",
+   "HOS-6",
+   "HOS-2",
+   "ROT-4"
+  ],
+  "relevant": [
+   "HOS-3"
+  ],
+  "ms": 514.12,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R19",
+  "group": "Arabic and typos",
+  "found": [
+   "DRS-4",
+   "DRS-3",
+   "DRS-2",
+   "DRS-5",
+   "DRS-1"
+  ],
+  "relevant": [
+   "DRS-4"
+  ],
+  "ms": 487.09,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R20",
+  "group": "Arabic and typos",
+  "found": [
+   "HOS-7",
+   "HOS-6",
+   "HOS-5",
+   "HOS-3",
+   "HOS-2"
+  ],
+  "relevant": [
+   "HOS-7"
+  ],
+  "ms": 485.82,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R21",
+  "group": "Arabic and typos",
+  "found": [
+   "HOS-6",
+   "ROT-1",
+   "ROT-4",
+   "HOS-1",
+   "ROT-7"
+  ],
+  "relevant": [
+   "ROT-1"
+  ],
+  "ms": 606.17,
+  "recall@1": 0.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R22",
+  "group": "several rules",
+  "found": [
+   "HOS-6",
+   "ROT-4",
+   "ROT-6",
+   "ROT-3",
+   "ROT-7"
+  ],
+  "relevant": [
+   "HOS-6",
+   "ROT-4"
+  ],
+  "ms": 562.48,
+  "recall@1": 0.5,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R23",
+  "group": "several rules",
+  "found": [
+   "DRS-2",
+   "DRS-6",
+   "ROT-1",
+   "DRS-3",
+   "DRS-4"
+  ],
+  "relevant": [
+   "DRS-2",
+   "DRS-6"
+  ],
+  "ms": 503.23,
+  "recall@1": 0.5,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "vector",
+  "id": "R24",
+  "group": "several rules",
+  "found": [
+   "DRS-1",
+   "DRS-6",
+   "DRS-2",
+   "DRS-5",
+   "DRS-4"
+  ],
+  "relevant": [
+   "DRS-1",
+   "DRS-6"
+  ],
+  "ms": 543.95,
+  "recall@1": 0.5,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R01",
+  "group": "same words",
+  "found": [
+   "HOS-2",
+   "HOS-4",
+   "ROT-4",
+   "ROT-5",
+   "HOS-3"
+  ],
+  "relevant": [
+   "HOS-2"
+  ],
+  "ms": 729.91,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R02",
+  "group": "same words",
+  "found": [
+   "HOS-5",
+   "HOS-7",
+   "HOS-4",
+   "ROT-3",
+   "HOS-3"
+  ],
+  "relevant": [
+   "HOS-5"
+  ],
+  "ms": 567.05,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R03",
+  "group": "same words",
+  "found": [
+   "DRS-4",
+   "DRS-3",
+   "DRS-5",
+   "DRS-6",
+   "ROT-3"
+  ],
+  "relevant": [
+   "DRS-4"
+  ],
+  "ms": 497.13,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R04",
+  "group": "same words",
+  "found": [
+   "ROT-2",
+   "ROT-3",
+   "ROT-7",
+   "HOS-2",
+   "HOS-6"
+  ],
+  "relevant": [
+   "ROT-2"
+  ],
+  "ms": 522.77,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R05",
+  "group": "same words",
+  "found": [
+   "ROT-7",
+   "HOS-10",
+   "HOS-7",
+   "ROT-5",
+   "ROT-4"
+  ],
+  "relevant": [
+   "ROT-7"
+  ],
+  "ms": 557.56,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R06",
+  "group": "same words",
+  "found": [
+   "HOS-3",
+   "HOS-7",
+   "HOS-6",
+   "DRS-1",
+   "HOS-8"
+  ],
+  "relevant": [
+   "HOS-3"
+  ],
+  "ms": 1685.18,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R07",
+  "group": "same words",
+  "found": [
+   "DRS-6",
+   "DRS-1",
+   "DRS-2",
+   "DRS-5",
+   "HOS-4"
+  ],
+  "relevant": [
+   "DRS-6"
+  ],
+  "ms": 557.83,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R08",
+  "group": "same words",
+  "found": [
+   "HOS-10",
+   "HOS-7",
+   "HOS-4",
+   "ROT-6",
+   "HOS-5"
+  ],
+  "relevant": [
+   "HOS-10"
+  ],
+  "ms": 521.99,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R09",
+  "group": "other words",
+  "found": [
+   "HOS-4",
+   "HOS-6",
+   "HOS-5",
+   "HOS-1",
+   "HOS-7"
+  ],
+  "relevant": [
+   "HOS-4"
+  ],
+  "ms": 517.27,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R10",
+  "group": "other words",
+  "found": [
+   "HOS-8",
+   "HOS-9",
+   "DRS-1",
+   "HOS-2",
+   "HOS-3"
+  ],
+  "relevant": [
+   "HOS-8"
+  ],
+  "ms": 616.55,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R11",
+  "group": "other words",
+  "found": [
+   "HOS-5",
+   "HOS-1",
+   "HOS-4",
+   "HOS-3",
+   "HOS-6"
+  ],
+  "relevant": [
+   "HOS-1"
+  ],
+  "ms": 482.5,
+  "recall@1": 0.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R12",
+  "group": "other words",
+  "found": [
+   "ROT-5",
+   "HOS-7",
+   "HOS-6",
+   "HOS-5",
+   "HOS-3"
+  ],
+  "relevant": [
+   "HOS-7"
+  ],
+  "ms": 489.19,
+  "recall@1": 0.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R13",
+  "group": "other words",
+  "found": [
+   "ROT-3",
+   "ROT-2",
+   "DRS-3",
+   "HOS-6",
+   "HOS-9"
+  ],
+  "relevant": [
+   "ROT-3"
+  ],
+  "ms": 752.58,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R14",
+  "group": "other words",
+  "found": [
+   "HOS-2",
+   "ROT-5",
+   "ROT-7",
+   "HOS-7",
+   "HOS-6"
+  ],
+  "relevant": [
+   "ROT-5"
+  ],
+  "ms": 740.52,
+  "recall@1": 0.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R15",
+  "group": "other words",
+  "found": [
+   "DRS-5",
+   "DRS-1",
+   "DRS-2",
+   "DRS-4",
+   "HOS-6"
+  ],
+  "relevant": [
+   "DRS-5"
+  ],
+  "ms": 467.38,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R16",
+  "group": "other words",
+  "found": [
+   "DRS-5",
+   "DRS-1",
+   "HOS-9",
+   "HOS-8",
+   "HOS-6"
+  ],
+  "relevant": [
+   "HOS-9"
+  ],
+  "ms": 569.03,
+  "recall@1": 0.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R17",
+  "group": "Arabic and typos",
+  "found": [
+   "HOS-4",
+   "HOS-1",
+   "HOS-5",
+   "HOS-6",
+   "ROT-5"
+  ],
+  "relevant": [
+   "HOS-4"
+  ],
+  "ms": 540.79,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R18",
+  "group": "Arabic and typos",
+  "found": [
+   "HOS-3",
+   "HOS-7",
+   "HOS-6",
+   "HOS-2",
+   "ROT-4"
+  ],
+  "relevant": [
+   "HOS-3"
+  ],
+  "ms": 506.29,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R19",
+  "group": "Arabic and typos",
+  "found": [
+   "DRS-4",
+   "DRS-3",
+   "DRS-2",
+   "DRS-5",
+   "DRS-1"
+  ],
+  "relevant": [
+   "DRS-4"
+  ],
+  "ms": 601.32,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R20",
+  "group": "Arabic and typos",
+  "found": [
+   "HOS-7",
+   "HOS-6",
+   "HOS-5",
+   "HOS-3",
+   "HOS-2"
+  ],
+  "relevant": [
+   "HOS-7"
+  ],
+  "ms": 534.4,
+  "recall@1": 1.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R21",
+  "group": "Arabic and typos",
+  "found": [
+   "HOS-6",
+   "ROT-1",
+   "ROT-4",
+   "HOS-1",
+   "ROT-7"
+  ],
+  "relevant": [
+   "ROT-1"
+  ],
+  "ms": 520.1,
+  "recall@1": 0.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R22",
+  "group": "several rules",
+  "found": [
+   "ROT-6",
+   "HOS-6",
+   "ROT-4",
+   "ROT-3",
+   "ROT-5"
+  ],
+  "relevant": [
+   "HOS-6",
+   "ROT-4"
+  ],
+  "ms": 606.24,
+  "recall@1": 0.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R23",
+  "group": "several rules",
+  "found": [
+   "ROT-1",
+   "DRS-2",
+   "DRS-6",
+   "DRS-3",
+   "DRS-4"
+  ],
+  "relevant": [
+   "DRS-2",
+   "DRS-6"
+  ],
+  "ms": 597.53,
+  "recall@1": 0.0,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ },
+ {
+  "how": "hybrid",
+  "id": "R24",
+  "group": "several rules",
+  "found": [
+   "DRS-1",
+   "DRS-6",
+   "DRS-2",
+   "DRS-5",
+   "DRS-4"
+  ],
+  "relevant": [
+   "DRS-1",
+   "DRS-6"
+  ],
+  "ms": 682.55,
+  "recall@1": 0.5,
+  "recall@3": 1.0,
+  "recall@5": 1.0
+ }
+]
